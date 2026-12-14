@@ -1,0 +1,140 @@
+\documentclass{zhvt-classic}
+
+\usepackage{xcolor}
+\usepackage{tikz}
+\definecolor{sealbrown}{HTML}{874434}
+\ExplSyntaxOn
+\color_set:nnn { sealbrown } { HTML } { 874434 }
+\ExplSyntaxOff
+
+\zhvtset{
+  grid color       = sealbrown,
+  main font        = GenRyuMin2TW-SB,
+  main font path   = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  jiazhu font      = GenRyuMin2TW-M,
+  jiazhu font path = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  shukou page number chars = 5,
+  shukou title chars = 4,
+}
+
+% 封面标题倍数：2.2 倍
+\title{明史}[册6][2.2]\author{明·張廷玉等　撰}
+\maker{闲叟漫記·重製}
+
+\ExplSyntaxOn
+\AtBeginDocument{
+  \dim_set:Nn \l__zhvt_shukou_chapter_title_start_dim
+    { \l__zhvt_shukou_title_height_dim + \l__zhvt_font_size_dim * 2 }
+  \dim_set:Nn \l__zhvt_shukou_page_number_start_dim
+    { \l__zhvt_shukou_chapter_title_start_dim + \l__zhvt_shukou_chapter_title_height_dim }
+}
+\ExplSyntaxOff
+
+\begin{document}
+\xeCJKDeclareCharClass{CJK}{"25A1}
+\xeCJKDeclareCharClass{CJK}{"25A0}
+\xeCJKDeclareCharClass{CJK}{"25CB}
+\xeCJKDeclareCharClass{CJK}{"25CE}
+\xeCJKDeclareCharClass{CJK}{"2500}
+\xeCJKDeclareCharClass{CJK}{"2506}
+\xeCJKDeclareCharClass{CJK}{"3013}
+\xeCJKDeclareCharClass{CJK}{"3016,"3017}
+\xeCJKDeclareCharClass{CJK}{"3005}
+
+% 阙文方框 / 小节圈 / 志书小节横线 归 CJK 字类
+%
+
+
+\author{明·張廷玉等　撰}
+\maker{闲叟漫記·重製}
+\input{bk_lie_214.tex}
+\input{bk_lie_215.tex}
+\input{bk_lie_216.tex}
+\input{bk_lie_217.tex}
+\input{bk_lie_218.tex}
+\input{bk_lie_219.tex}
+\input{bk_lie_220.tex}
+\input{bk_lie_221.tex}
+\input{bk_lie_222.tex}
+\input{bk_lie_223.tex}
+\input{bk_lie_224.tex}
+\input{bk_lie_225.tex}
+\input{bk_lie_226.tex}
+\input{bk_lie_227.tex}
+\input{bk_lie_228.tex}
+\input{bk_lie_229.tex}
+\input{bk_lie_230.tex}
+\input{bk_lie_231.tex}
+\input{bk_lie_232.tex}
+\input{bk_lie_233.tex}
+\input{bk_lie_234.tex}
+\input{bk_lie_235.tex}
+\input{bk_lie_236.tex}
+\input{bk_lie_237.tex}
+\input{bk_lie_238.tex}
+\input{bk_lie_239.tex}
+\input{bk_lie_240.tex}
+\input{bk_lie_241.tex}
+\input{bk_lie_242.tex}
+\input{bk_lie_243.tex}
+\input{bk_lie_244.tex}
+\input{bk_lie_245.tex}
+\input{bk_lie_246.tex}
+\input{bk_lie_247.tex}
+\input{bk_lie_248.tex}
+\input{bk_lie_249.tex}
+\input{bk_lie_250.tex}
+\input{bk_lie_251.tex}
+\input{bk_lie_252.tex}
+\input{bk_lie_253.tex}
+\input{bk_lie_254.tex}
+\input{bk_lie_255.tex}
+\input{bk_lie_256.tex}
+\input{bk_lie_257.tex}
+\input{bk_lie_258.tex}
+\input{bk_lie_259.tex}
+\input{bk_lie_260.tex}
+\input{bk_lie_261.tex}
+\input{bk_lie_262.tex}
+\input{bk_lie_263.tex}
+\input{bk_lie_264.tex}
+\input{bk_lie_265.tex}
+\input{bk_lie_266.tex}
+\input{bk_lie_267.tex}
+\input{bk_lie_268.tex}
+\input{bk_lie_269.tex}
+\input{bk_lie_270.tex}
+\input{bk_lie_271.tex}
+\input{bk_lie_272.tex}
+\input{bk_lie_273.tex}
+\input{bk_lie_274.tex}
+\input{bk_lie_275.tex}
+\input{bk_lie_276.tex}
+\input{bk_lie_277.tex}
+\input{bk_lie_278.tex}
+\input{bk_lie_279.tex}
+\input{bk_lie_280.tex}
+\input{bk_lie_281.tex}
+\input{bk_lie_282.tex}
+\input{bk_lie_283.tex}
+\input{bk_lie_284.tex}
+\input{bk_lie_285.tex}
+\input{bk_lie_286.tex}
+\input{bk_lie_287.tex}
+\input{bk_lie_288.tex}
+\input{bk_lie_289.tex}
+\input{bk_lie_290.tex}
+\input{bk_lie_291.tex}
+\input{bk_lie_292.tex}
+\input{bk_lie_293.tex}
+\input{bk_lie_294.tex}
+\input{bk_lie_295.tex}
+\input{bk_lie_296.tex}
+\input{bk_lie_297.tex}
+\input{bk_lie_298.tex}
+\input{bk_lie_299.tex}
+\input{bk_lie_300.tex}
+\input{bk_lie_301.tex}
+\input{bk_lie_302.tex}
+
+\end{document}

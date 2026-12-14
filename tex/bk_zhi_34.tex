@@ -1,0 +1,60 @@
+\documentclass{zhvt-classic}
+
+\usepackage{xcolor}
+\usepackage{tikz}
+\definecolor{sealbrown}{HTML}{874434}
+\ExplSyntaxOn
+\color_set:nnn { sealbrown } { HTML } { 874434 }
+\ExplSyntaxOff
+
+\zhvtset{
+  grid color       = sealbrown,
+  main font        = GenRyuMin2TW-SB,
+  main font path   = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  jiazhu font      = GenRyuMin2TW-M,
+  jiazhu font path = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  shukou page number chars = 5,
+  shukou title chars = 4,
+}
+
+% 封面标题倍数：2.2 倍
+\title{明史}[志][2.2]\author{明·張廷玉等　撰}
+\maker{闲叟漫記·重製}
+
+\ExplSyntaxOn
+\AtBeginDocument{
+  \dim_set:Nn \l__zhvt_shukou_chapter_title_start_dim
+    { \l__zhvt_shukou_title_height_dim + \l__zhvt_font_size_dim * 2 }
+  \dim_set:Nn \l__zhvt_shukou_page_number_start_dim
+    { \l__zhvt_shukou_chapter_title_start_dim + \l__zhvt_shukou_chapter_title_height_dim }
+}
+\ExplSyntaxOff
+
+\begin{document}
+\xeCJKDeclareCharClass{CJK}{"25A1}
+\xeCJKDeclareCharClass{CJK}{"25A0}
+\xeCJKDeclareCharClass{CJK}{"25CB}
+\xeCJKDeclareCharClass{CJK}{"25CE}
+\xeCJKDeclareCharClass{CJK}{"2500}
+\xeCJKDeclareCharClass{CJK}{"2506}
+\xeCJKDeclareCharClass{CJK}{"3013}
+\xeCJKDeclareCharClass{CJK}{"3016,"3017}
+\xeCJKDeclareCharClass{CJK}{"3005}
+
+% 阙文方框 / 小节圈 / 志书小节横线 归 CJK 字类
+%
+
+
+\chapter{明史·志曆四}
+志第十 历四
+大统历法二立成
+立成者，以日月五星盈缩迟疾之数，预为排定，以便推步取用也。《元志》、《历经》步七政盈缩迟疾，皆有二术。其一术以三差立算者，即　布立成法也。其又术云，以其下盈缩分，乘入限分万约之，以加其下盈缩积者，用立成法也。而遣立成未载，无从入算。今依《大统历通轨》具录之。其目四：曰太阳盈缩，曰晨昏分，曰太阴迟疾，曰五星盈缩。余详《法原》及《推步》卷中。按《元史》，至正十七年《授时历》成。十九年王恂卒，时历虽颁，然立成之数尚皆有定藁。郭守敬比类编次，整齐分秒，裁为二卷。而今钦天监本，载嘉议大夫太史令臣王恂奉敕撰。意者王先有藁，而郭卒成之欤？
+太阳盈初缩末限立成冬至前后二象限同用
+表格略
+晨分加二百五十分，为日出分。日周一万分，内减晨分为昏分。昏分减二百五十分，为日入分，又减五千分，为半昼分。故立成只列晨昏分，则出入及半昼分皆具，不必尽列也。
+以下表格略
+\thispagestyle{empty}
+% 卷34 页码
+
+
+\end{document}
